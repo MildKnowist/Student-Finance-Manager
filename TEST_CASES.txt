@@ -1,0 +1,34 @@
+SUGGESTED PROJECT TEST CASES
+=============================
+
+Run these tests in the program. Actual output can be recorded in the project report.
+
+1. Normal income input
+   Action: Add income of Rs. 5000 with source Pocket Money.
+   Expected: Income added successfully.
+
+2. Normal expense input
+   Action: Add Food expense of Rs. 250.
+   Expected: Expense added successfully.
+
+3. Balance calculation
+   Action: View Balance after the two tests above.
+   Expected: Total income Rs. 5000, expenses Rs. 250, remaining Rs. 4750.
+
+4. Invalid amount
+   Action: Try adding an expense with amount "abc".
+   Expected: Invalid amount message; program continues running.
+
+5. Boundary / invalid amount
+   Action: Try adding an expense with amount 0 or -100.
+   Expected: Amount must be greater than zero; no transaction is saved.
+
+6. Monthly filter
+   Action: Select View Transactions by Month and enter the current month in YYYY-MM format.
+   Expected: Only transactions from that month are displayed.
+
+7. Budget alert
+   Action: Set a budget of Rs. 100 and record expenses greater than Rs. 100 this month.
+   Expected: Expense analysis displays a budget exceeded alert.
+
+Note: Use a fresh copy of the CSV files or remove test records before the final demonstration.
